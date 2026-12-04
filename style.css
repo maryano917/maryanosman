@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: 'ms gothic', sans-serif;
+  background: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 19px;
+}
+
+.container {
+  background: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 33px;
+  padding: 99px;
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+
+}
+
+h1 {
+  font-size: 23px;
+  color: #000000;
+  margin-bottom: 29px;
+
+}
+
+#instruction {
+  font-size: 19px;
+  font-style: none;
+  color: #000000;
+  margin-bottom: 29px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 19px;
+}
+
+.choice-btn {
+  padding: 21px;
+  font-family: 'ms gothic', sans-serif;
+  font-size: 19px;
+  font-weight: none;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 33px;
+  color: #000000;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.choice-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.choice-btn:active {
+  transform: translateY(0);
+}
+
+/* the color of the buttons will be set in the JS file */
+.color-btn {
+  background-color: var(--btn-color);
+}
+
+.number-btn {
+  background:  #000000;
+  color: #ffffff;
+  font-size: 19px;
+}
+
+.result-box {
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 1px;
+  animation: fadeIn 0.4s ease;
+
+}
+
+#fortune-text {
+  font-size: 19px;
+  line-height: 33px;
+  color: #3298b2;
+  margin-bottom: 30px;
+}
+
+.reset-btn {
+  background: #ddffdb;
+  color: #5d9e71;
+  font-family: 'ms gothic', sans-serif;
+  border: 1px solid #000000;
+  padding: 19px;
+  font-size: 19px;
+  border-radius: 33px;
+  transition: background 0.2s ease;
+}
+
+.reset-btn:hover {
+  background: #ffffff;
+}
+
+.hidden {
+  display: none;
+}
+
+/* a simple animation for the result box */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}

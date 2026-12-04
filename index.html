@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fortune Teller</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1 class="title">☆ Fortune Teller ☆</h1>
+    <p id="instruction">pick a color:</p>
+
+    <!-- step 1: select a color  -->
+    <div id="color-step" class="button-grid">
+      <button class="choice-btn color-btn" data-color="red" style="--btn-color: #e25271;">red</button>
+      <button class="choice-btn color-btn" data-color="blue" style="--btn-color: #68bfd5;">blue</button>
+      <button class="choice-btn color-btn" data-color="green" style="--btn-color: #B1D9BD;">green</button>
+      <button class="choice-btn color-btn" data-color="yellow" style="--btn-color: #F2FBBD;">yellow</button>
+    </div>
+
+    <!-- step 2: select a number -->
+    <div id="number-step" class="button-grid hidden">
+      <button class="choice-btn number-btn" data-number="1">1</button>
+      <button class="choice-btn number-btn" data-number="2">2</button>
+      <button class="choice-btn number-btn" data-number="3">3</button>
+      <button class="choice-btn number-btn" data-number="4">4</button>
+    </div>
+
+    <!-- step 3: reveal the fortune -->
+    <div id="result-step" class="result-box hidden">
+      <p id="fortune-text"></p>
+      <button id="reset-btn" class="reset-btn">Try your luck again?</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
